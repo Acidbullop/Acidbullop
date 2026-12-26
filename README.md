@@ -1,28 +1,69 @@
-[![MasterHead](https://wallpapercave.com/wp/wp3082259.png)](https://github.com/KrishnaMishra)
+<h1 align="center">Hi, I'm Krishna Mishra 👋</h1>
 
-# Krishna Mishra
-
-## "You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions."  
-### — Bhagavad Gita, Chapter 2, Verse 47
-
-<h1 align="center">Hi 👋, I'm Krishna Mishra</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-- 🌱 I’m currently learning **blender animation, coding, video editing,**
-
-- 📝 I regularly write articles on [https://www.blogger.com/blog/posts/2668087003636197936?pli=1#create](https://www.blogger.com/blog/posts/2668087003636197936?pli=1#create)
-
-- 📫 How to reach me **krishna0101misrha@gmail.com**
-
-- ⚡ Fun fact **I am very funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/krishna-mishra-5bb920272/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/krishna-mishra-5bb920272/" height="30" width="40" /></a>
-<a href="https://medium.com/@krishna0101mishra" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@krishna0101mishra" height="30" width="40" /></a>
-<a href="https://discord.gg/Acidbullop" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Acidbullop" height="30" width="40" /></a>
+<p align="center">
+  <strong>MBA Computer Management · Aspiring AI & Software Developer</strong>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> </p>
+<p align="center">
+  Building technology at the intersection of business, artificial intelligence and software development.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/krishna-mishra-5bb920272/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@krishna0101mishra">Medium</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Acidbullop?tab=repositories">Repositories</a>
+</p>
+
+---
+
+## About me
+
+I'm a postgraduate student pursuing an MBA in Computer Management in India, with a background in commerce and an interest in building practical, human-centered technology.
+
+- 🎓 Exploring the intersection of management, software engineering and business analytics.
+- 💻 Developing my skills through hands-on projects in web development and programming.
+- 🤖 Learning about applied AI, data quality and intelligent automation.
+- ✍️ Interested in technical writing, creative technology and open-source collaboration.
+
+## Technical toolkit
+
+| Area | Skills & tools |
+| :--- | :--- |
+| Web development | HTML, CSS, JavaScript, WordPress |
+| Programming | Java |
+| Version control | Git, GitHub |
+| Creative technology | Blender, video and photo editing |
+| Currently exploring | Python, applied AI, data analytics, automated testing |
+
+## Featured projects
+
+| Project | What it does | Status |
+| :--- | :--- | :--- |
+| [**SkillBridge**](https://github.com/Acidbullop/html-website/tree/main/SkillBridge) | Rule-based career and skill-gap analysis with explainable scoring, personalized learning roadmaps and documented tests. | Existing prototype |
+| **Vigilora AI** | Proposed quality-checking tool for individual case safety reports (ICSRs), with explainable findings and synthetic-data evaluation. | Concept / planned prototype |
+| **FinSight** | Proposed financial analytics dashboard for visualizing business performance and financial data. | Planned |
+
+### Project spotlight: SkillBridge
+
+SkillBridge helps students and early-career learners identify skill gaps and explore career pathways. It uses transparent, weighted scoring and runs locally in the browser without an AI API.
+
+**Stack:** HTML · CSS · JavaScript · Node.js test suite
+
+[Source code and documentation](https://github.com/Acidbullop/html-website/tree/main/SkillBridge) · [Tests](https://github.com/Acidbullop/html-website/blob/main/SkillBridge/tests/engine.test.cjs) · [MIT license](https://github.com/Acidbullop/html-website/blob/main/SkillBridge/LICENSE)
+
+## What I'm working toward
+
+- Build and document reliable software prototypes.
+- Apply AI responsibly to meaningful, real-world problems.
+- Write reproducible tests and clear project documentation.
+- Make useful, genuine contributions to open-source projects.
+
+## Let's connect
+
+I'm interested in learning opportunities, internships, hackathons and collaborating on software, AI and business technology projects.
+
+[LinkedIn](https://www.linkedin.com/in/krishna-mishra-5bb920272/) · [Medium](https://medium.com/@krishna0101mishra) · [GitHub](https://github.com/Acidbullop)
+
+---
+
+<p align="center"><em>Learn continuously. Build thoughtfully. Improve with every project.</em></p>
